@@ -4,7 +4,7 @@ GameEntity : "{31B8D047E27D9FF1}Prefabs/Circle_Patches/Patch_Reaper_Base.et" {
   InventoryItemComponent "{657B0C0AEEF49C10}" {
    Attributes SCR_ItemAttributeCollection "{657B0C0AEEF49C16}" {
     ItemDisplayName SCR_ItemHintUIInfo "{657B0C0AEEF49F14}" {
-     Name "Task Force Raider"
+     Name "No Sleep"
      Description "Task Force Raider"
     }
    }
