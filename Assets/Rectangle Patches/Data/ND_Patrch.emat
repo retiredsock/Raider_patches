@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.546 0.531 0.481 1
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ BCRMap "{628CAE2B5C692E8A}Assets/Rectangle Patches/Data/nousdefions.edds"
+}
