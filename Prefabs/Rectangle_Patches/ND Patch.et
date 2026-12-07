@@ -1,0 +1,21 @@
+GameEntity : "{FBE8D2BB07B1B041}Prefabs/Rectangle_Patches/Rectangle_DemonHunter_Patch_Red.et" {
+ ID "657C17E446464A1E"
+ components {
+  InventoryItemComponent "{657C17E446464A0E}" {
+   Attributes SCR_ItemAttributeCollection "{657C17E446464A0D}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{657C17E446464A0A}" {
+     Name "Nous Defions"
+     Description ""
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{657C17E446464A39}" {
+   WornMaterialsOverride {
+    "{B828530DCC5390F6}Assets/Rectangle Patches/Data/Walker_Patrch.emat"
+   }
+   ItemMaterialsOverride {
+    "{8B877C62F7D5FB44}Assets/Rectangle Patches/Data/ND_Patrch.emat"
+   }
+  }
+ }
+}
