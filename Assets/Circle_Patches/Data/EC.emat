@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.474 0.474 0.474 1
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ BCRMap "{9AD376B9BF84A8C1}Assets/Circle_Patches/Data/EC.edds"
+}
